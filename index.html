@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vanness Lao, graphic and UI/UX designer</title>
+  <meta name="description" content="Portfolio of Vanness Lao: brand identity, merchandise, posters, printables and web design.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,600;1,300;1,600;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#design">Skip to the work</a>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top">Vanness <b>Lao</b></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#design">Design work</a>
+      <a href="#web">Web design</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="progress" id="progress" aria-hidden="true"></span>
+  </header>
+
+  <main>
+    <section class="hero aurora" id="top">
+      <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+      <div class="hero-copy">
+        <p class="hello">Hey! I’m <b>Vanness Lao</b>,</p>
+        <h1>
+          <span class="line"><span><i>a</i> graphic <i>&amp;</i></span></span>
+          <span class="line"><span>UI/UX designer</span></span>
+        </h1>
+        <div class="rule"></div>
+        <p class="intro">A BS Information Technology graduate of the Polytechnic University of the Philippines, Magna Cum Laude, now a Digital Creative &amp; Multimedia Designer at ATDX. I make digital and print work that is both creative and functional.</p>
+        <div class="actions">
+          <a class="pill" href="#featured">Explore portfolio</a>
+          <a class="text-link" href="#contact">Get in touch</a>
+          <a class="text-link" href="assets/Vanness_M_Lao_Resume.pdf" download>Download résumé</a>
+        </div>
+      </div>
+      <div class="hero-art" id="heroArt">
+        <img src="assets/img/portrait.webp" alt="Vanness Lao with posters he designed floating around him" width="612" height="712">
+      </div>
+    </section>
+
+    <!-- 3D: posters spiral around a light; scrolling flies the camera through them -->
+    <section class="vx is-plain" id="featured" aria-labelledby="vxTitle">
+      <div class="vx-stage">
+        <canvas class="vx-canvas" aria-hidden="true"></canvas>
+        <div class="vx-head">
+          <h2 class="title" id="vxTitle">Featured <b>pieces</b></h2>
+          <p><span class="vx-3d">Scroll to travel through eight pieces. Select one to see it larger.</span><span class="vx-flat">Eight pieces to start with. Select one to see it larger.</span></p>
+        </div>
+        <div class="vx-caption" aria-live="polite">
+          <span class="vx-count"></span>
+          <h3 class="vx-name"></h3>
+          <p class="vx-note"></p>
+          <button class="pill small vx-open" type="button">View piece</button>
+        </div>
+        <div class="vx-plain gallery" id="vxPlain"></div>
+      </div>
+    </section>
+
+    <section class="section about aurora" id="about">
+      <i class="blob b4"></i>
+      <h2 class="title right">About <b>me</b></h2>
+      <div class="rule"></div>
+      <div class="about-grid">
+        <div>
+          <h3>Background</h3>
+          <p>My journey started with a strong interest in technology and creativity, which led me to explore both software development and design. I found a passion for blending function with visual storytelling, and have since worked on everything from branding and merchandise to web development and UI/UX.</p>
+        </div>
+        <div>
+          <h3>Design approach</h3>
+          <p>Design should be functional, simple and human-centered. Every element must serve a purpose, whether to guide, engage or inspire. I value clarity over clutter, accessibility over aesthetics alone, and creativity that solves real problems.</p>
+        </div>
+      </div>
+      <h3 class="tools-title">Skills and tools</h3>
+      <div class="tabs" id="skillTabs" role="group" aria-label="Skill groups"></div>
+      <ul class="chips" id="skills"></ul>
+    </section>
+
+    <section class="section" id="design">
+      <h2 class="title">Design <b>work</b></h2>
+      <div class="rule"></div>
+      <p class="lead">Brand identity, merchandise, posters and printables. Pick a category, then open any piece to see it larger.</p>
+      <div class="tabs" id="filters" role="group" aria-label="Filter design work"></div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="section web aurora" id="web">
+      <i class="blob b5"></i>
+      <h2 class="title right">Web <b>design</b></h2>
+      <div class="rule"></div>
+      <p class="lead">Websites and apps designed in Figma. Choose a project, then scroll inside the window to look through it.</p>
+      <div class="showcase">
+        <div class="projects" id="projects" role="group" aria-label="Web design projects"></div>
+        <div class="stage" id="stage" aria-live="polite">
+          <div class="window">
+            <div class="bar"><i></i><i></i><i></i><span id="winName"></span></div>
+            <div class="screen" id="screen" tabindex="0"><img id="winImg" alt=""></div>
+          </div>
+          <p id="winText"></p>
+        </div>
+      </div>
+      <a class="pill small" href="https://www.figma.com/design/NfrAkTz0ryI0YagavXC3ko/Lao--Vanness-M.---UI-UX-Designs-Portfolio" target="_blank" rel="noopener">Open the Figma file</a>
+      <h3 class="mock-title">Mockups</h3>
+      <div class="mockups" id="mockups"></div>
+    </section>
+
+    <section class="section" id="experience">
+      <h2 class="title">Experience</h2>
+      <div class="rule"></div>
+      <div class="jobs" id="jobs"></div>
+      <div class="edu">
+        <div>
+          <h3>Education</h3>
+          <div class="school">
+            <img src="assets/img/pup-logo.svg" alt="Polytechnic University of the Philippines seal" width="72" height="72">
+            <p><b>Polytechnic University of the Philippines</b><br>BS Information Technology, 2022 to 2026<br>Magna Cum Laude, consistent President’s List awardee</p>
+          </div>
+        </div>
+        <div>
+          <h3>Organizations</h3>
+          <ul>
+            <li><b>AWS Cloud Club Philippines</b> <span class="role">Graphic Designer</span></li>
+            <li><b>Cisco NetConnect</b> <span class="role">Co-Lead Graphic Designer</span></li>
+            <li><b>Junior Blockchain Education Consortium of the Philippines</b> <span class="role">Merchandise Designer</span></li>
+            <li><b>Women Who Code Manila</b> <span class="role">Event Facilitator</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact aurora" id="contact">
+      <i class="blob b1"></i><i class="blob b2"></i>
+      <h2 class="title big"><b>Grateful you<br>made it here!</b></h2>
+      <div class="rule"></div>
+      <p>Your time means a lot. Let’s keep the creativity flowing. Connect with me anytime.</p>
+      <div class="actions">
+        <a class="pill" href="mailto:vannesslao01@gmail.com">Email me</a>
+        <a class="pill" href="assets/Vanness_M_Lao_Resume.pdf" download>Download résumé</a>
+        <button class="text-link" id="copy" data-email="vannesslao01@gmail.com">Copy email address</button>
+        <a class="text-link" href="https://www.linkedin.com/in/vanness-lao-710607295" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="lightbox" aria-labelledby="lbTitle">
+    <button class="lb-close" id="lbClose">Close</button>
+    <figure>
+      <img id="lbImg" alt="">
+      <figcaption><strong id="lbTitle"></strong><span id="lbText"></span></figcaption>
+    </figure>
+    <div class="lb-nav">
+      <button id="lbPrev">Previous</button>
+      <span id="lbCount"></span>
+      <button id="lbNext">Next</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+  <script type="importmap">
+  { "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+  } }
+  </script>
+  <script type="module" src="vortex.js"></script>
+</body>
+</html>
